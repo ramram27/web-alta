@@ -17,11 +17,101 @@ body{
     border: 1px solid #1F06AC;
 }
 
-.course{
+.course-info{
     background-color: #FFEFC4;
     color: #36415A;
+    /* margin-bottom: 15px; */
+     padding: 15px;
+     border: 1px solid #363199;
 }
 
 .course-dec{
     background-color: #4D8DBA;
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #363199;
 }
+.frontend{
+    background-color: #C4A4DA;
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #363199;
+}
+
+ol{
+    padding-left: 15px;
+}
+
+.backend{
+    background-color: #76C0EC;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #363199;
+}
+
+.database{
+    background-color: #E3F2FD;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.programming{
+    background-color: #FFADEE;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.course-module{
+    background-color: #99C2FF;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+ul{
+    padding-left: 15px;
+}
+
+.technology{
+    background-color: #78A4CB;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.development{
+    background-color: #056ec9;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.learning{
+    background-color: #57626c;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.elegibility{
+     background-color: #FBEFEF;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.course-schedule{
+     background-color: #BBD5DA;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.math{
+    background-color: #618764;
+    border: 1px solid #363199;
+    margin-top: 15px;
+    padding: 15px;
+}
+
